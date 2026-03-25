@@ -4,6 +4,10 @@
 
 **Price: $49 one-time** | No subscription. No seat fees. Works forever.
 
+### [>> Buy Now ($49) <<](https://buy.stripe.com/7sYaEX8eSfOHfAw5x57kc00)
+
+After purchase, you'll receive a download link. Run the installer:
+
 ---
 
 ## The Problem
