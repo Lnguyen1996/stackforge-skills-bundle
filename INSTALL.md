@@ -127,5 +127,4 @@ done
 - Claude may combine skill instructions with its own knowledge. This is normal.
 - For stricter adherence, add "Follow the SKILL.md instructions exactly" to your prompt.
 
-**Need help?**
-Open an issue or email support with your Claude Code version (`claude --version`) and the skill that isn't working.
+**Need help?** Email support@simmerfy.com or open a GitHub issue.

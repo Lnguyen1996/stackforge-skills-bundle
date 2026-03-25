@@ -6,6 +6,9 @@ Thumbs.db
 *.zip
 *.tar.gz
 
+# Paid skill files (not for public repo)
+skills/
+
 # Editor files
 *.swp
 *.swo

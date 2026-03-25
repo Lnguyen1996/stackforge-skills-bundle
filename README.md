@@ -138,6 +138,12 @@ stackforge-skills-bundle/
 
 ---
 
+## Support
+
+Questions? Issues? Email support@simmerfy.com or open a GitHub issue.
+
+---
+
 ## License
 
 Personal and team use. Do not redistribute or resell. One purchase covers unlimited machines for the buyer and their immediate team.
