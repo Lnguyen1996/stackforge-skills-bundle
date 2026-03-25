@@ -42,7 +42,13 @@ skipped=0
 
 for skill in "${SKILLS[@]}"; do
   if [ ! -d "$SOURCE_DIR/$skill" ]; then
-    echo "  [SKIP] $skill — not found in bundle"
+    echo "  [SKIP] $skill — directory not found in bundle"
+    ((skipped++))
+    continue
+  fi
+
+  if [ ! -f "$SOURCE_DIR/$skill/SKILL.md" ]; then
+    echo "  [SKIP] $skill — missing SKILL.md (broken skill)"
     ((skipped++))
     continue
   fi
